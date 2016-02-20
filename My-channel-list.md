@@ -1,0 +1,1 @@
+[壹電視新聞](http://wowza4.nexttv.com.tw/liveedge/eratv3/chunklist.m3u8)
